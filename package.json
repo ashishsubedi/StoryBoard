@@ -14,7 +14,7 @@
     "cookie": "^2.0.2",
     "cookie-parser": "^1.4.7",
     "express": "^4.16.4",
-    "express-handlebars": "^5.3.1",
+    "express-handlebars": "^9.0.6",
     "express-session": "^1.19.0",
     "method-override": "^3.0.0",
     "moment": "^2.23.0",
